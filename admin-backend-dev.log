@@ -1,0 +1,8 @@
+
+> english-learning-platform-ai@1.0.0 dev:admin:backend
+> npm run dev --workspace admin/backend
+
+
+> english-learning-platform-admin-backend@1.0.0 dev
+> nodemon src/server.js
+

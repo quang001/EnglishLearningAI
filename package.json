@@ -1,0 +1,27 @@
+{
+  "name": "english-learning-platform-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "English vocabulary learning platform using cognitive learning methods and AI.",
+  "workspaces": [
+    "main/frontend",
+    "main/backend",
+    "admin/frontend",
+    "admin/backend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace main/backend\" \"npm run dev --workspace main/frontend\"",
+    "dev:frontend": "npm run dev --workspace main/frontend",
+    "dev:backend": "npm run dev --workspace main/backend",
+    "dev:admin": "concurrently \"npm run dev --workspace admin/backend\" \"npm run dev --workspace admin/frontend\"",
+    "dev:admin:frontend": "npm run dev --workspace admin/frontend",
+    "dev:admin:backend": "npm run dev --workspace admin/backend",
+    "seed": "npm run seed --workspace main/backend",
+    "infra:up": "docker compose -f main/docker-compose.yml up -d",
+    "infra:up:cache": "docker compose -f main/docker-compose.yml --profile cache up -d",
+    "infra:down": "docker compose -f main/docker-compose.yml down"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

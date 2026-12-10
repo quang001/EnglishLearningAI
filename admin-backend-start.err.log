@@ -1,0 +1,41 @@
+Failed to start admin server: MongooseServerSelectionError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+    at _handleConnectionErrors (D:\DuAn_Rieng\english-learning-platform-ai\node_modules\mongoose\lib\connection.js:1169:11)
+    at NativeConnection.openUri (D:\DuAn_Rieng\english-learning-platform-ai\node_modules\mongoose\lib\connection.js:1100:11)
+    at async connectDb (file:///D:/DuAn_Rieng/english-learning-platform-ai/admin/backend/src/config/db.js:7:3)
+    at async bootstrap (file:///D:/DuAn_Rieng/english-learning-platform-ai/admin/backend/src/server.js:7:5) {
+  errorLabelSet: Set(0) {},
+  reason: TopologyDescription {
+    type: 'Unknown',
+    servers: Map(1) { 'localhost:27017' => [ServerDescription] },
+    stale: false,
+    compatible: true,
+    heartbeatFrequencyMS: 10000,
+    localThresholdMS: 15,
+    setName: null,
+    maxElectionId: null,
+    maxSetVersion: null,
+    commonWireVersion: 0,
+    logicalSessionTimeoutMinutes: null
+  },
+  code: undefined,
+  cause: TopologyDescription {
+    type: 'Unknown',
+    servers: Map(1) { 'localhost:27017' => [ServerDescription] },
+    stale: false,
+    compatible: true,
+    heartbeatFrequencyMS: 10000,
+    localThresholdMS: 15,
+    setName: null,
+    maxElectionId: null,
+    maxSetVersion: null,
+    commonWireVersion: 0,
+    logicalSessionTimeoutMinutes: null
+  }
+}
+npm error Lifecycle script `start` failed with error:
+npm error code 1
+npm error path D:\DuAn_Rieng\english-learning-platform-ai\admin\backend
+npm error workspace english-learning-platform-admin-backend@1.0.0
+npm error location D:\DuAn_Rieng\english-learning-platform-ai\admin\backend
+npm error command failed
+npm error command C:\WINDOWS\system32\cmd.exe /d /s /c node src/server.js
